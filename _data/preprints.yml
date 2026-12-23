@@ -1,6 +1,13 @@
 # Preprints / under review. Same format as publications.yml.
 # Newest first. Wrap your own name in **double asterisks** to bold it.
 
+- title: "Face inversion effects in a vision--language model"
+  authors: "**J. E. Prunty**, J. Burden, P. Quinn, L. G. Cheke"
+  venue: "Preprint"
+  year: 2026
+  links:
+    doi: https://arxiv.org/abs/2612.28966
+
 - title: "Using profiles of cognitive capability to assess AI suitability for workplace tasks"
   authors: "**J. E. Prunty**, M. Tešić, P. Quinn,J. Hernández-Orallo, L. G. Cheke"
   venue: "Preprint"

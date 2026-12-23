@@ -1,6 +1,11 @@
 # Add a news item by copying a block. Newest first.
 # date: free text (e.g. "Jun 2026"). content: Markdown allowed.
 
+- date: Dec 2026
+  content: >-
+    New preprint using mechanistic interpretability to probe VLM face processing:
+    **Face inversion effects in a vision--language model**
+
 - date: Sep 2026
   content: >-
     New technical report from our collaboration with Accenture: **Using profiles of 
@@ -15,8 +20,3 @@
   content: >-
     Our paper **General scales unlock AI evaluation with explanatory and
     predictive power** is published in *Nature*.
-
-- date: July 2025
-  content: >-
-    Presented **INTUIT: Investigating intuitive reasoning in humans and language
-    models** at *CogSci* in San Francisco.
